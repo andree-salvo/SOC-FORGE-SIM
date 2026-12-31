@@ -8,7 +8,7 @@
 
 I developed SOCForgeSIM to bridge the gap between cybersecurity theory and practical security operations. It is an interactive, single-user training environment that simulates enterprise security monitoring, alert triage, incident investigation, and defensive response workflows.
 
-![SOCForgeSIM dashboard](docs/screenshots/dashboard-1672.webp)
+<img width="1919" height="992" alt="SOCForgeSIM - Dashboard 1" src="https://github.com/user-attachments/assets/879e1617-8fbe-4089-bcd2-7ad601e40fed" />
 
 ## Key features
 
