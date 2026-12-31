@@ -60,22 +60,6 @@ node backend/server.js
 
 Open http://127.0.0.1:4173. On Windows, the included `Start SOCForgeSIM.cmd` launcher is an alternative. No npm installation is required. Native macOS execution remains unverified.
 
-## Responsive design
-
-<details>
-<summary>Additional dashboard screenshots</summary>
-
-### Laptop
-![Laptop dashboard](docs/screenshots/dashboard-1366.webp)
-
-### Compact layout
-![Compact dashboard](docs/screenshots/dashboard-1024.webp)
-
-### Mobile
-<img src="docs/screenshots/dashboard-390.webp" width="300" alt="Mobile dashboard">
-
-</details>
-
 ## Testing and current limitations
 
 Project documentation records 21 passing Windows expansion tests and Windows Edge browser smoke testing across four viewport sizes. These results are documented historical runs, not newly executed tests. Full KQL/SPL, SOAR, advanced forensic tooling, remote connectivity and native macOS validation remain outstanding. The current build is a local prototype, not a production SOC platform.
