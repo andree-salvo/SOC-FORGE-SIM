@@ -2,13 +2,13 @@
 
 **Enterprise Security Operations Center Simulator | Blue Team Training Platform**
 
-![Node.js 24](https://img.shields.io/badge/Node.js-24-339933) ![JavaScript](https://img.shields.io/badge/JavaScript-ES-F7DF1E) ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57) ![Status](https://img.shields.io/badge/Status-In%20Development-8250df)
+![Node.js 24](https://img.shields.io/badge/Node.js-24-339933) ![JavaScript](https://img.shields.io/badge/JavaScript-ES-F7DF1E) ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57) ![Status](https://img.shields.io/badge/Status-Operational-22c55e)
 
 ## Overview
 
 I developed SOCForgeSIM to bridge the gap between cybersecurity theory and practical security operations. It is an interactive, single-user training environment that simulates enterprise security monitoring, alert triage, incident investigation, and defensive response workflows.
 
-![SOCForgeSIM dashboard](docs/screenshots/dashboard-1672.webp)
+<img width="1919" height="992" alt="SOCForgeSIM - Dashboard 1" src="https://github.com/user-attachments/assets/879e1617-8fbe-4089-bcd2-7ad601e40fed" />
 
 ## Key features
 
