@@ -66,7 +66,7 @@ Project documentation records 21 passing Windows expansion tests and Windows Edg
 
 ## Documentation
 
-- [API DOCUMENTATION](docs/API_DOCUMENTATION.md)
+- [API DOCUMENTATION](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/API_DOCUMENTATION.md)
 - [ARCHITECTURE](docs/ARCHITECTURE.md)
 - [DATABASE SCHEMA](docs/DATABASE_SCHEMA.md)
 - [DESIGN](docs/DESIGN.md)
