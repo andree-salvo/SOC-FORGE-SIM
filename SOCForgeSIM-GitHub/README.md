@@ -67,20 +67,19 @@ Project documentation records 21 passing Windows expansion tests and Windows Edg
 ## Documentation
 
 - [API DOCUMENTATION](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/API_DOCUMENTATION.md)
-- [ARCHITECTURE](docs/ARCHITECTURE.md)
-- [DATABASE SCHEMA](docs/DATABASE_SCHEMA.md)
-- [DESIGN](docs/DESIGN.md)
-- [EXPANSION](docs/EXPANSION.md)
-- [IMPLEMENTATION STATUS](docs/IMPLEMENTATION_STATUS.md)
-- [MACOS SETUP](docs/MACOS_SETUP.md)
-- [REQUIREMENTS](docs/REQUIREMENTS.md)
-- [ROADMAP](docs/ROADMAP.md)
-- [SECURITY](docs/SECURITY.md)
-- [TESTING](docs/TESTING.md)
-- [UI PLAN](docs/UI_PLAN.md)
-- [USER GUIDE](docs/USER_GUIDE.md)
-- [WINDOWS SETUP](docs/WINDOWS_SETUP.md)
-
+- [ARCHITECTURE](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/ARCHITECTURE.md)
+- [DATABASE SCHEMA](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/DATABASE_SCHEMA.md)
+- [DESIGN](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/DESIGN.md)
+- [EXPANSION](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/EXPANSION.md)
+- [IMPLEMENTATION STATUS](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/IMPLEMENTATION_STATUS.md)
+- [MACOS SETUP](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/MACOS_SETUP.md)
+- [REQUIREMENTS](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/REQUIREMENTS.md)
+- [ROADMAP](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/ROADMAP.md)
+- [SECURITY](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/SECURITY.md)
+- [TESTING](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/TESTING.md)
+- [UI PLAN](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/UI_PLAN.md)
+- [USER GUIDE](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/USER_GUIDE.md)
+- [WINDOWS SETUP](https://github.com/andree-salvo/SOCForgeSIM/blob/main/SOCForgeSIM-GitHub/docs/WINDOWS_SETUP.md)
 - [Changelog](CHANGELOG.md)
 
 ## Disclaimer
